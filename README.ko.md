@@ -49,6 +49,3 @@
 
 Cell2Cell 고객 이탈 데이터 (Duke University Fuqua School of Business, Teradata Center for CRM), 비상업적 교육 목적으로 사용.
 
-## 감사의 말
-
-코드 작성과 문서화에 AI 어시스턴트(Claude)의 도움을 받았습니다. 데이터 선정, 결과 검토와 결론 도출은 직접 수행했습니다.
